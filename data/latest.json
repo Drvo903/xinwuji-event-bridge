@@ -1,12 +1,141 @@
 {
-  "updated_at": "2026-11-29T12:20:44.570457+00:00",
+  "updated_at": "2026-11-30T14:07:48.317060+00:00",
   "source": "https://www.xinwuji.com/api/v1/fundingProjects",
   "scan_window": {
-    "pages": 182,
+    "pages": 183,
     "page_size": 12,
     "max_pages": 200
   },
   "items": [
+    {
+      "id": 4574,
+      "title": "2026杭州玩偶嘉年华【HZDP】12th",
+      "category_name": "",
+      "company_name": "Dollyparadise",
+      "status": 10,
+      "created_at": "2026-11-30 16:08:53",
+      "project_url": "https://www.xinwuji.com/pc/#/detail?id=4574",
+      "detail": {
+        "id": 4574,
+        "title": "2026杭州玩偶嘉年华【HZDP】12th",
+        "describe": "",
+        "category_name": "",
+        "company_name": "Dollyparadise",
+        "status": 10,
+        "start_time": 1796026080,
+        "over_time": 1798362000,
+        "detail_information": {
+          "image": "https://i.zhuoyou.com/upload/images/202611/w_790_h_1293_s_204130_4ad6aecf-2b82-47f6-b58d-31c4c78f556e.jpg",
+          "text": ""
+        },
+        "update": []
+      },
+      "goods": {
+        "data": [
+          {
+            "id": 52541,
+            "project_id": 4574,
+            "name": "杭州《HZDP》DollyParadise第12届杭州娃展",
+            "description": "杭州《HZDP》DollyParadise第12届杭州娃展，门票1张，请注意：一人一票（对应一张证件），一经售出不退不换",
+            "thumbnail": "https://i.zhuoyou.com/uploads/202611/9951796026590261130.jpg",
+            "thumb_urls": [
+              "https://i.zhuoyou.com/uploads/202611/9951796026590261130.jpg"
+            ],
+            "stock_count_total": 999999,
+            "stock_total": 999999,
+            "quota": 0,
+            "updated_at": "2026-11-30 16:17:44",
+            "market_price": "60.00",
+            "delivery_time": "2026-11-30 00:00:00",
+            "is_preferential": 0,
+            "preferential_time": 0,
+            "transport_id": 0,
+            "use_coupon_on": 1,
+            "relation_goods": null,
+            "goods_sort": 0,
+            "start_time": 1798336800,
+            "over_time": 1798362000,
+            "is_show_support": 1,
+            "audience_num": 1,
+            "preferential_text": "早鸟",
+            "option_name": "杭州《HZDP》DollyParadise第12届杭州娃展",
+            "is_stock_infinte": 1,
+            "activity_time": "2026.12.27-2026.12.27",
+            "preferential_price": "60.00",
+            "show_msg": "",
+            "is_can_buy": 1
+          }
+        ],
+        "project": {
+          "id": 4574,
+          "company_id": 1096,
+          "type": 3,
+          "company_name": "Dollyparadise",
+          "company_user_id": 1653681,
+          "company_logo": "https://i.zhuoyou.com/upload/images/202505/w_1030_h_699_s_57998_0f5a0723-c6c0-4583-918b-16d3158e250a.png",
+          "category_id": 0,
+          "category_cover": "",
+          "category_name": "",
+          "title": "2026杭州玩偶嘉年华【HZDP】12th",
+          "cover": "https://i.zhuoyou.com/uploads/202611/9341796025931261130.jpg",
+          "list_cover": "https://i.zhuoyou.com/uploads/202611/8471796025935261130.jpg",
+          "share_cover": "https://i.zhuoyou.com/uploads/202611/9341796025931261130.jpg",
+          "pc_cover": "",
+          "video": "",
+          "video_detail": null,
+          "status": 10,
+          "target_amount": 0,
+          "reach_amount": 0,
+          "support_number": 0,
+          "reservation_num": 0,
+          "follow_num": 0,
+          "platform_type": 10,
+          "comment_num": 0,
+          "select_comment_num": 0,
+          "reservation_time": 1796026074,
+          "start_time": 1796026080,
+          "over_time": 1798362000,
+          "min_price": "60.00",
+          "max_price": "60.00",
+          "remark": "<p><img src=\"https://i.zhuoyou.com/upload/images/202611/w_790_h_1293_s_204130_4ad6aecf-2b82-47f6-b58d-31c4c78f556e.jpg\" style=\"padding-top: 1em; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202611/w_790_h_1161_s_176814_81f9e324-2da2-4b53-96b7-34b7b8417536.jpg\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202611/w_790_h_1968_s_339191_c8800010-caf7-4ae8-8eaa-36d8492eea8b.jpg\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202611/w_790_h_1814_s_788126_0dfda3e1-0a39-4826-b13e-41e59589b921.jpg\" style=\"padding-top: 0px; padding-bottom: 1em; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /></p>",
+          "describe": "",
+          "is_preferential": 0,
+          "select_comment_on": 0,
+          "preparation_show_on": 0,
+          "original_price": "0.00",
+          "created_at": "2026-11-30 16:08:53",
+          "related_goods_id": 0,
+          "is_hidden": 0,
+          "source_status": 10,
+          "head_cover": "https://i.zhuoyou.com/uploads/202611/9341796025931261130.jpg",
+          "format_follow_num": "0",
+          "format_comment_num": "0",
+          "is_show_progress": 1,
+          "relay_members": []
+        },
+        "preferential_time": 86400,
+        "now_time": 1796047161
+      },
+      "updates": {
+        "data": [],
+        "total_page": 0,
+        "total": 0,
+        "limit": 20,
+        "now_page": 1
+      },
+      "activity_dates": [
+        "2026-12-27"
+      ],
+      "date_status": "confirmed",
+      "date_confidence": "explicit_year",
+      "event_status": "upcoming",
+      "date_sources": [
+        "ticket_activity_time"
+      ],
+      "region_status": "target_region",
+      "first_seen_at": "2026-11-30T13:59:23.010058+00:00",
+      "last_seen_at": "2026-11-30T13:59:23.010068+00:00"
+    },
     {
       "id": 395,
       "title": "正版游戏王卡牌国庆欢乐特惠活动",
@@ -475,7 +604,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1795954813
+        "now_time": 1796047636
       },
       "updates": {
         "data": [
@@ -570,7 +699,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:18:06.012318+00:00",
-      "last_seen_at": "2026-11-29T12:20:14.404654+00:00"
+      "last_seen_at": "2026-11-30T14:07:17.537826+00:00"
     },
     {
       "id": 552,
@@ -710,7 +839,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1795954797
+        "now_time": 1796047620
       },
       "updates": {
         "data": [
@@ -753,7 +882,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:17:51.743001+00:00",
-      "last_seen_at": "2026-11-29T12:19:58.248390+00:00"
+      "last_seen_at": "2026-11-30T14:07:01.456888+00:00"
     },
     {
       "id": 3133,
@@ -1031,7 +1160,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1795954570
+        "now_time": 1796047394
       },
       "updates": {
         "data": [],
@@ -1047,7 +1176,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:40.102851+00:00",
-      "last_seen_at": "2026-11-29T12:16:11.080123+00:00"
+      "last_seen_at": "2026-11-30T14:03:15.809509+00:00"
     },
     {
       "id": 3134,
@@ -1457,7 +1586,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1795954567
+        "now_time": 1796047392
       },
       "updates": {
         "data": [],
@@ -1473,7 +1602,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:37.666324+00:00",
-      "last_seen_at": "2026-11-29T12:16:08.297316+00:00"
+      "last_seen_at": "2026-11-30T14:03:13.129816+00:00"
     },
     {
       "id": 3160,
@@ -2891,7 +3020,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1795954556
+        "now_time": 1796047382
       },
       "updates": {
         "data": [
@@ -3428,7 +3557,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:31.212401+00:00",
-      "last_seen_at": "2026-11-29T12:15:58.358371+00:00"
+      "last_seen_at": "2026-11-30T14:03:04.245157+00:00"
     },
     {
       "id": 3270,
@@ -3644,7 +3773,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1795954543
+        "now_time": 1796047368
       },
       "updates": {
         "data": [],
@@ -3660,7 +3789,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:17.297482+00:00",
-      "last_seen_at": "2026-11-29T12:15:44.435091+00:00"
+      "last_seen_at": "2026-11-30T14:02:49.797294+00:00"
     },
     {
       "id": 4330,
@@ -3856,7 +3985,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1795954357
+        "now_time": 1796047181
       },
       "updates": {
         "data": [],
@@ -3872,7 +4001,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:11:40.133649+00:00",
-      "last_seen_at": "2026-11-29T12:12:38.213184+00:00"
+      "last_seen_at": "2026-11-30T13:59:42.573358+00:00"
     }
   ]
 }
