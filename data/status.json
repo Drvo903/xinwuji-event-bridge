@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T04:49:16.167265+00:00",
+  "updated_at": "2026-12-05T12:26:27.230585+00:00",
   "collector_status": "partial",
-  "pages_read": 183,
-  "projects_scanned": 2195,
+  "pages_read": 184,
+  "projects_scanned": 2198,
   "raw_candidate_count": 147,
   "ticket_candidate_count": 54,
   "expired_candidate_count": 45,
   "retained_item_count": 8,
-  "list_total": 2195,
+  "list_total": 2198,
   "errors": [
     "detail 3058: Unexpected API response for https://www.xinwuji.com/api/v1.10/fundingProject/3058: {'cd': 2003, 'code': 2003, 'msg': '无法访问该项目'}"
   ]
