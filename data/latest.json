@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:48:49.255488+00:00",
+  "updated_at": "2026-12-09T17:09:18.108314+00:00",
   "source": "https://www.xinwuji.com/api/v1/fundingProjects",
   "scan_window": {
     "pages": 184,
@@ -114,7 +114,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796740834
+        "now_time": 1796835640
       },
       "updates": {
         "data": [],
@@ -134,7 +134,240 @@
       ],
       "region_status": "target_region",
       "first_seen_at": "2026-11-30T13:59:23.010058+00:00",
-      "last_seen_at": "2026-12-08T14:40:34.988381+00:00"
+      "last_seen_at": "2026-12-09T17:00:40.994450+00:00"
+    },
+    {
+      "id": 4608,
+      "title": "杭州JM04桌游跑团展 | 第三个你",
+      "category_name": "",
+      "company_name": "简单桌游",
+      "status": 10,
+      "created_at": "2026-12-09 16:28:52",
+      "project_url": "https://www.xinwuji.com/pc/#/detail?id=4608",
+      "detail": {
+        "id": 4608,
+        "title": "杭州JM04桌游跑团展 | 第三个你",
+        "describe": "",
+        "category_name": "",
+        "company_name": "简单桌游",
+        "status": 10,
+        "start_time": 1796825851,
+        "over_time": 1798128000,
+        "detail_information": {
+          "image": "https://i.zhuoyou.com/upload/images/202612/w_1080_h_2403_s_2218881_e38b2f5a-de93-4ea5-ade0-181a0dfcc77b.png",
+          "text": ""
+        },
+        "update": []
+      },
+      "goods": {
+        "data": [
+          {
+            "id": 53261,
+            "project_id": 4608,
+            "name": "JM04单日单人票 9:00-17:00",
+            "description": "预售票49元，现场购票79元。\r\n现场可获得JM04专属票根 × 1，「WRITER」JM04限定主题明信片 × 2。\r\n猎人桌游吧单人1小时体验券 × 1。\r\n可任选12/25-27中的任何一天进行核销。",
+            "thumbnail": "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_42499_3ea2f30e-6e38-4895-a069-1ab83c704775.jpg",
+            "thumb_urls": [
+              "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_42499_3ea2f30e-6e38-4895-a069-1ab83c704775.jpg"
+            ],
+            "stock_count_total": 999999,
+            "stock_total": 999997,
+            "quota": 0,
+            "updated_at": "2026-12-09 23:28:17",
+            "market_price": "49.00",
+            "delivery_time": "-0001-11-30 00:00:00",
+            "is_preferential": 0,
+            "preferential_time": 86400,
+            "transport_id": 0,
+            "use_coupon_on": 0,
+            "relation_goods": null,
+            "goods_sort": 0,
+            "start_time": 1798128000,
+            "over_time": 1798362000,
+            "is_show_support": 1,
+            "audience_num": 1,
+            "preferential_text": "早鸟",
+            "option_name": "JM04单日单人票 9:00-17:00",
+            "is_stock_infinte": 1,
+            "activity_time": "2026.12.25-2026.12.27",
+            "preferential_price": "49.00",
+            "show_msg": "",
+            "is_can_buy": 1
+          },
+          {
+            "id": 53279,
+            "project_id": 4608,
+            "name": "JM04单日双人票 9:00-17:00",
+            "description": "此为双人预售票档，单张现场购票79元。\r\n现场可获得JM04专属票根 × 2，「WRITER」JM04限定主题明信片 × 4。\r\n猎人桌游吧单人1小时体验券 × 1。\r\n可任选12/25-27中的任何一天进行核销。",
+            "thumbnail": "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_43165_e40c36b0-3b7b-4622-b834-c0f9d4141dd5.jpg",
+            "thumb_urls": [
+              "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_43165_e40c36b0-3b7b-4622-b834-c0f9d4141dd5.jpg"
+            ],
+            "stock_count_total": 999999,
+            "stock_total": 999997,
+            "quota": 0,
+            "updated_at": "2026-12-09 22:45:42",
+            "market_price": "79.00",
+            "delivery_time": "-0001-11-30 00:00:00",
+            "is_preferential": 0,
+            "preferential_time": 86400,
+            "transport_id": 0,
+            "use_coupon_on": 0,
+            "relation_goods": null,
+            "goods_sort": 0,
+            "start_time": 1798128000,
+            "over_time": 1798362000,
+            "is_show_support": 1,
+            "audience_num": 2,
+            "preferential_text": "早鸟",
+            "option_name": "JM04单日双人票 9:00-17:00",
+            "is_stock_infinte": 1,
+            "activity_time": "2026.12.25-2026.12.27",
+            "preferential_price": "79.00",
+            "show_msg": "",
+            "is_can_buy": 1
+          },
+          {
+            "id": 53280,
+            "project_id": 4608,
+            "name": "JM04单日学生票9:00-17:00",
+            "description": "学生预售票29元，现场购票79元。\r\n现场可获得JM04专属票根 × 1，「WRITER」JM04限定主题明信片 × 2。\r\n猎人桌游吧单人1小时体验券 × 1。\r\n可任选12/25-27中的任何一天进行核销。\r\n学生票需现场出示在校学生证件核验，否则需要现场补差价。",
+            "thumbnail": "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_39853_15b84b70-6c98-46a9-aeea-6d94f46012a4.jpg",
+            "thumb_urls": [
+              "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_39853_15b84b70-6c98-46a9-aeea-6d94f46012a4.jpg"
+            ],
+            "stock_count_total": 999999,
+            "stock_total": 999996,
+            "quota": 0,
+            "updated_at": "2026-12-09 22:58:44",
+            "market_price": "29.00",
+            "delivery_time": "-0001-11-30 00:00:00",
+            "is_preferential": 0,
+            "preferential_time": 86400,
+            "transport_id": 0,
+            "use_coupon_on": 1,
+            "relation_goods": null,
+            "goods_sort": 0,
+            "start_time": 1798128000,
+            "over_time": 1798362000,
+            "is_show_support": 1,
+            "audience_num": 1,
+            "preferential_text": "早鸟",
+            "option_name": "JM04单日学生票9:00-17:00",
+            "is_stock_infinte": 1,
+            "activity_time": "2026.12.25-2026.12.27",
+            "preferential_price": "29.00",
+            "show_msg": "",
+            "is_can_buy": 1
+          },
+          {
+            "id": 53281,
+            "project_id": 4608,
+            "name": "JM04单日VIP票8:30-17:00",
+            "description": "限量30张，可提前30分钟入场。\r\n现场可获得JM04专属票根 × 1，「WRITER」JM04限定主题明信片 × 2，\r\nJM04“第三个你”主题帆布袋 × 1，JM04“第三个你”亚克力立牌 × 1，\r\nJM04“第三个你”冰箱贴 × 1，猎人桌游吧单人1小时体验券 × 1。\r\n可任选12/25-27中的任何一天进行核销。",
+            "thumbnail": "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_44917_656a60b8-c03e-4d73-9ee7-e6f7c3102e6a.jpg",
+            "thumb_urls": [
+              "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_44917_656a60b8-c03e-4d73-9ee7-e6f7c3102e6a.jpg"
+            ],
+            "stock_count_total": 30,
+            "stock_total": 30,
+            "quota": 1,
+            "updated_at": "2026-12-09 22:06:44",
+            "market_price": "109.00",
+            "delivery_time": "-0001-11-30 00:00:00",
+            "is_preferential": 0,
+            "preferential_time": 86400,
+            "transport_id": 0,
+            "use_coupon_on": 0,
+            "relation_goods": null,
+            "goods_sort": 0,
+            "start_time": 1798128000,
+            "over_time": 1798362000,
+            "is_show_support": 1,
+            "audience_num": 1,
+            "preferential_text": "早鸟",
+            "option_name": "JM04单日VIP票8:30-17:00",
+            "is_stock_infinte": 0,
+            "activity_time": "2026.12.25-2026.12.27",
+            "preferential_price": "109.00",
+            "show_msg": "",
+            "is_can_buy": 1
+          }
+        ],
+        "project": {
+          "id": 4608,
+          "company_id": 467,
+          "type": 3,
+          "company_name": "简单桌游",
+          "company_user_id": 548474,
+          "company_logo": "https://i.zhuoyou.com/upload/images/202601/w_800_h_800_s_71485_7b5dba11-dcaa-4d77-a97f-be5a2b9000e1.jpg",
+          "category_id": 0,
+          "category_cover": "",
+          "category_name": "",
+          "title": "杭州JM04桌游跑团展 | 第三个你",
+          "cover": "https://i.zhuoyou.com/upload/images/202612/w_720_h_546_s_522008_961f8704-741c-4e6c-8bf6-ebd51733508b.png",
+          "list_cover": "https://i.zhuoyou.com/upload/images/202612/w_686_h_280_s_308344_59f6e09f-d70c-4d0a-87d2-7a1d3f4acf8e.png",
+          "share_cover": "https://i.zhuoyou.com/upload/images/202612/w_720_h_546_s_522008_961f8704-741c-4e6c-8bf6-ebd51733508b.png",
+          "pc_cover": "https://i.zhuoyou.com/upload/images/202612/w_1200_h_650_s_945750_beea519c-71d0-4ad1-81ed-f8466d3d2a06.png",
+          "video": "https://i.zhuoyou.com/upload/images/202612/5b491ca5-011f-4009-802f-d265e5bd70d6.mp4",
+          "video_detail": {
+            "width": 1920,
+            "height": 1080,
+            "time": 82
+          },
+          "status": 10,
+          "target_amount": 1,
+          "reach_amount": 34300,
+          "support_number": 7,
+          "reservation_num": 2,
+          "follow_num": 5,
+          "platform_type": 10,
+          "comment_num": 0,
+          "select_comment_num": 0,
+          "reservation_time": 1796804954,
+          "start_time": 1796825851,
+          "over_time": 1798128000,
+          "min_price": "29.00",
+          "max_price": "109.00",
+          "remark": "<p><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_2403_s_2218881_e38b2f5a-de93-4ea5-ade0-181a0dfcc77b.png\" style=\"padding-top: 1em; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_2320_s_392952_e7a0ccee-ad9c-47a0-be45-588945d7dc1e.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_2664_s_2087505_e3f9bbb8-6fa4-454b-9d75-cd60c0902b22.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_2952_s_3001718_5879d5cf-2208-4c74-ac3c-d079dc09eb9b.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_2776_s_1530089_cc62ed59-e12d-42e4-beca-dad9ad8685db.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_3104_s_1084109_700e7902-9547-4800-8244-b5408f49e6f9.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_1652_s_1499101_8d235ab9-4fa8-419e-aa24-c5ec99144389.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_2664_s_1349198_6403926a-4128-4e53-a7d4-fe7d62e3f272.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_913_s_675330_a4d2e4e3-2b0a-4c3f-98e6-6e50500947af.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_3186_s_1613472_c3e63914-1969-4fc2-82f2-645a5a21e237.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_2004_s_1758407_9ae1296a-bc25-4412-8e54-bb48bf33ed0d.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_3260_s_3028019_d3b634e4-1ffc-480c-84dd-fb8c0bfe1765.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_2768_s_2751576_b773cb2c-8fde-4ca5-a398-429a19c7598d.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_2868_s_2215685_df539ace-bec7-4267-8055-97ab7d473621.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_3208_s_3484949_c512f62f-b002-4767-a128-b4fb0579afb6.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_2836_s_1328636_e05f622e-90af-4374-a113-5bff563f631d.png\" style=\"padding-top: 0px; padding-bottom: 0px; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /><img src=\"https://i.zhuoyou.com/upload/images/202612/w_1080_h_3573_s_1069484_c11c216e-7fe2-43c6-bd9b-ff77ee4543c6.png\" style=\"padding-top: 0px; padding-bottom: 1em; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /></p>",
+          "describe": "",
+          "is_preferential": 0,
+          "select_comment_on": 0,
+          "preparation_show_on": 0,
+          "original_price": "0.00",
+          "created_at": "2026-12-09 16:28:52",
+          "related_goods_id": 0,
+          "is_hidden": 0,
+          "source_status": 10,
+          "head_cover": "https://i.zhuoyou.com/upload/images/202612/w_720_h_546_s_522008_961f8704-741c-4e6c-8bf6-ebd51733508b.png",
+          "format_follow_num": "5",
+          "format_comment_num": "0",
+          "is_show_progress": 1,
+          "relay_members": []
+        },
+        "preferential_time": 86400,
+        "now_time": 1796835632
+      },
+      "updates": {
+        "data": [],
+        "total_page": 0,
+        "total": 0,
+        "limit": 20,
+        "now_page": 1
+      },
+      "activity_dates": [
+        "2026-12-25",
+        "2026-12-27"
+      ],
+      "date_status": "confirmed",
+      "date_confidence": "explicit_year",
+      "event_status": "upcoming",
+      "date_sources": [
+        "ticket_activity_time"
+      ],
+      "region_status": "target_region",
+      "first_seen_at": "2026-12-09T17:00:33.297907+00:00",
+      "last_seen_at": "2026-12-09T17:00:33.297920+00:00"
     },
     {
       "id": 395,
@@ -604,7 +837,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796741297
+        "now_time": 1796836124
       },
       "updates": {
         "data": [
@@ -699,7 +932,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:18:06.012318+00:00",
-      "last_seen_at": "2026-12-08T14:48:18.871108+00:00"
+      "last_seen_at": "2026-12-09T17:08:45.924695+00:00"
     },
     {
       "id": 552,
@@ -839,7 +1072,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796741281
+        "now_time": 1796836109
       },
       "updates": {
         "data": [
@@ -882,7 +1115,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:17:51.743001+00:00",
-      "last_seen_at": "2026-12-08T14:48:02.876173+00:00"
+      "last_seen_at": "2026-12-09T17:08:30.383314+00:00"
     },
     {
       "id": 3133,
@@ -1160,7 +1393,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796741062
+        "now_time": 1796835881
       },
       "updates": {
         "data": [],
@@ -1176,7 +1409,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:40.102851+00:00",
-      "last_seen_at": "2026-12-08T14:44:23.087300+00:00"
+      "last_seen_at": "2026-12-09T17:04:42.430847+00:00"
     },
     {
       "id": 3134,
@@ -1586,7 +1819,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796741059
+        "now_time": 1796835877
       },
       "updates": {
         "data": [],
@@ -1602,7 +1835,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:37.666324+00:00",
-      "last_seen_at": "2026-12-08T14:44:20.412992+00:00"
+      "last_seen_at": "2026-12-09T17:04:38.464249+00:00"
     },
     {
       "id": 3160,
@@ -3020,7 +3253,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796741050
+        "now_time": 1796835867
       },
       "updates": {
         "data": [
@@ -3557,7 +3790,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:31.212401+00:00",
-      "last_seen_at": "2026-12-08T14:44:11.561305+00:00"
+      "last_seen_at": "2026-12-09T17:04:29.099612+00:00"
     },
     {
       "id": 3270,
@@ -3773,7 +4006,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796741035
+        "now_time": 1796835853
       },
       "updates": {
         "data": [],
@@ -3789,7 +4022,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:17.297482+00:00",
-      "last_seen_at": "2026-12-08T14:43:56.670076+00:00"
+      "last_seen_at": "2026-12-09T17:04:15.012102+00:00"
     },
     {
       "id": 4330,
@@ -3985,7 +4218,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796740853
+        "now_time": 1796835661
       },
       "updates": {
         "data": [],
@@ -4001,7 +4234,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:11:40.133649+00:00",
-      "last_seen_at": "2026-12-08T14:40:54.085071+00:00"
+      "last_seen_at": "2026-12-09T17:01:02.261335+00:00"
     }
   ]
 }
