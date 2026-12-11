@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:45:15.390562+00:00",
+  "updated_at": "2026-12-11T20:01:43.398573+00:00",
   "source": "https://www.xinwuji.com/api/v1/fundingProjects",
   "scan_window": {
     "pages": 184,
@@ -88,7 +88,7 @@
           "reach_amount": 6000,
           "support_number": 1,
           "reservation_num": 0,
-          "follow_num": 6,
+          "follow_num": 7,
           "platform_type": 10,
           "comment_num": 0,
           "select_comment_num": 0,
@@ -108,13 +108,13 @@
           "is_hidden": 0,
           "source_status": 10,
           "head_cover": "https://i.zhuoyou.com/uploads/202611/9341796025931261130.jpg",
-          "format_follow_num": "6",
+          "format_follow_num": "7",
           "format_comment_num": "0",
           "is_show_progress": 1,
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796927688
+        "now_time": 1797018698
       },
       "updates": {
         "data": [],
@@ -134,11 +134,11 @@
       ],
       "region_status": "target_region",
       "first_seen_at": "2026-11-30T13:59:23.010058+00:00",
-      "last_seen_at": "2026-12-10T18:34:49.964818+00:00"
+      "last_seen_at": "2026-12-11T19:51:40.065932+00:00"
     },
     {
       "id": 4608,
-      "title": "杭州JM04桌游跑团展 | 第三个你",
+      "title": "杭州JM04桌游展 | 第三个你",
       "category_name": "",
       "company_name": "简单桌游",
       "status": 10,
@@ -146,7 +146,7 @@
       "project_url": "https://www.xinwuji.com/pc/#/detail?id=4608",
       "detail": {
         "id": 4608,
-        "title": "杭州JM04桌游跑团展 | 第三个你",
+        "title": "杭州JM04桌游展 | 第三个你",
         "describe": "",
         "category_name": "",
         "company_name": "简单桌游",
@@ -173,7 +173,7 @@
             "stock_count_total": 999999,
             "stock_total": 999994,
             "quota": 0,
-            "updated_at": "2026-12-10 20:36:46",
+            "updated_at": "2026-12-11 11:44:57",
             "market_price": "49.00",
             "delivery_time": "-0001-11-30 00:00:00",
             "is_preferential": 0,
@@ -204,9 +204,9 @@
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_43165_e40c36b0-3b7b-4622-b834-c0f9d4141dd5.jpg"
             ],
             "stock_count_total": 999999,
-            "stock_total": 999993,
+            "stock_total": 999992,
             "quota": 0,
-            "updated_at": "2026-12-10 19:17:57",
+            "updated_at": "2026-12-11 10:25:02",
             "market_price": "79.00",
             "delivery_time": "-0001-11-30 00:00:00",
             "is_preferential": 0,
@@ -237,9 +237,9 @@
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_39853_15b84b70-6c98-46a9-aeea-6d94f46012a4.jpg"
             ],
             "stock_count_total": 999999,
-            "stock_total": 999987,
+            "stock_total": 999986,
             "quota": 0,
-            "updated_at": "2026-12-10 18:59:03",
+            "updated_at": "2026-12-11 15:59:07",
             "market_price": "29.00",
             "delivery_time": "-0001-11-30 00:00:00",
             "is_preferential": 0,
@@ -304,7 +304,7 @@
           "category_id": 0,
           "category_cover": "",
           "category_name": "",
-          "title": "杭州JM04桌游跑团展 | 第三个你",
+          "title": "杭州JM04桌游展 | 第三个你",
           "cover": "https://i.zhuoyou.com/upload/images/202612/w_720_h_546_s_522008_961f8704-741c-4e6c-8bf6-ebd51733508b.png",
           "list_cover": "https://i.zhuoyou.com/upload/images/202612/w_686_h_280_s_308344_59f6e09f-d70c-4d0a-87d2-7a1d3f4acf8e.png",
           "share_cover": "https://i.zhuoyou.com/upload/images/202612/w_720_h_546_s_522008_961f8704-741c-4e6c-8bf6-ebd51733508b.png",
@@ -317,12 +317,12 @@
           },
           "status": 10,
           "target_amount": 1,
-          "reach_amount": 106700,
-          "support_number": 22,
+          "reach_amount": 117500,
+          "support_number": 24,
           "reservation_num": 2,
-          "follow_num": 13,
+          "follow_num": 15,
           "platform_type": 10,
-          "comment_num": 2,
+          "comment_num": 4,
           "select_comment_num": 0,
           "reservation_time": 1796804954,
           "start_time": 1796825851,
@@ -340,13 +340,13 @@
           "is_hidden": 0,
           "source_status": 10,
           "head_cover": "https://i.zhuoyou.com/upload/images/202612/w_720_h_546_s_522008_961f8704-741c-4e6c-8bf6-ebd51733508b.png",
-          "format_follow_num": "13",
-          "format_comment_num": "2",
+          "format_follow_num": "15",
+          "format_comment_num": "4",
           "is_show_progress": 1,
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796927679
+        "now_time": 1797018689
       },
       "updates": {
         "data": [],
@@ -367,7 +367,7 @@
       ],
       "region_status": "target_region",
       "first_seen_at": "2026-12-09T17:00:33.297907+00:00",
-      "last_seen_at": "2026-12-10T18:34:40.825814+00:00"
+      "last_seen_at": "2026-12-11T19:51:31.111350+00:00"
     },
     {
       "id": 395,
@@ -837,7 +837,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796928276
+        "now_time": 1797019266
       },
       "updates": {
         "data": [
@@ -932,7 +932,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:18:06.012318+00:00",
-      "last_seen_at": "2026-12-10T18:44:38.362422+00:00"
+      "last_seen_at": "2026-12-11T20:01:07.615980+00:00"
     },
     {
       "id": 552,
@@ -1072,7 +1072,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796928257
+        "now_time": 1797019247
       },
       "updates": {
         "data": [
@@ -1115,7 +1115,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:17:51.743001+00:00",
-      "last_seen_at": "2026-12-10T18:44:18.419220+00:00"
+      "last_seen_at": "2026-12-11T20:00:48.187010+00:00"
     },
     {
       "id": 3133,
@@ -1393,7 +1393,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796927978
+        "now_time": 1797018979
       },
       "updates": {
         "data": [],
@@ -1409,7 +1409,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:40.102851+00:00",
-      "last_seen_at": "2026-12-10T18:39:40.097431+00:00"
+      "last_seen_at": "2026-12-11T19:56:20.250267+00:00"
     },
     {
       "id": 3134,
@@ -1819,7 +1819,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796927975
+        "now_time": 1797018975
       },
       "updates": {
         "data": [],
@@ -1835,7 +1835,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:37.666324+00:00",
-      "last_seen_at": "2026-12-10T18:39:36.727755+00:00"
+      "last_seen_at": "2026-12-11T19:56:17.046016+00:00"
     },
     {
       "id": 3160,
@@ -3253,7 +3253,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796927962
+        "now_time": 1797018963
       },
       "updates": {
         "data": [
@@ -3790,7 +3790,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:31.212401+00:00",
-      "last_seen_at": "2026-12-10T18:39:24.318867+00:00"
+      "last_seen_at": "2026-12-11T19:56:05.285597+00:00"
     },
     {
       "id": 3270,
@@ -4006,7 +4006,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796927946
+        "now_time": 1797018947
       },
       "updates": {
         "data": [],
@@ -4022,7 +4022,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:17.297482+00:00",
-      "last_seen_at": "2026-12-10T18:39:07.552856+00:00"
+      "last_seen_at": "2026-12-11T19:55:49.201572+00:00"
     },
     {
       "id": 4330,
@@ -4218,7 +4218,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1796927713
+        "now_time": 1797018723
       },
       "updates": {
         "data": [],
@@ -4234,7 +4234,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:11:40.133649+00:00",
-      "last_seen_at": "2026-12-10T18:35:14.743101+00:00"
+      "last_seen_at": "2026-12-11T19:52:04.299161+00:00"
     }
   ]
 }
