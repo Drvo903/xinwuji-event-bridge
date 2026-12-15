@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:48:33.856941+00:00",
+  "updated_at": "2026-12-15T23:37:43.624974+00:00",
   "source": "https://www.xinwuji.com/api/v1/fundingProjects",
   "scan_window": {
     "pages": 185,
@@ -114,7 +114,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797277242
+        "now_time": 1797377291
       },
       "updates": {
         "data": [],
@@ -134,7 +134,7 @@
       ],
       "region_status": "target_region",
       "first_seen_at": "2026-11-30T13:59:23.010058+00:00",
-      "last_seen_at": "2026-12-14T19:40:43.711017+00:00"
+      "last_seen_at": "2026-12-15T23:28:12.824841+00:00"
     },
     {
       "id": 4608,
@@ -171,9 +171,9 @@
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_42499_3ea2f30e-6e38-4895-a069-1ab83c704775.jpg"
             ],
             "stock_count_total": 999999,
-            "stock_total": 999991,
+            "stock_total": 999990,
             "quota": 0,
-            "updated_at": "2026-12-14 14:31:54",
+            "updated_at": "2026-12-15 17:54:50",
             "market_price": "49.00",
             "delivery_time": "-0001-11-30 00:00:00",
             "is_preferential": 0,
@@ -204,9 +204,9 @@
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_43165_e40c36b0-3b7b-4622-b834-c0f9d4141dd5.jpg"
             ],
             "stock_count_total": 999999,
-            "stock_total": 999990,
+            "stock_total": 999984,
             "quota": 0,
-            "updated_at": "2026-12-13 15:58:23",
+            "updated_at": "2026-12-15 17:28:25",
             "market_price": "79.00",
             "delivery_time": "-0001-11-30 00:00:00",
             "is_preferential": 0,
@@ -270,9 +270,9 @@
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_71887_f9068a44-530e-4ed1-899f-7a313f8c2ca7.jpg"
             ],
             "stock_count_total": 30,
-            "stock_total": 29,
+            "stock_total": 30,
             "quota": 1,
-            "updated_at": "2026-12-14 08:51:33",
+            "updated_at": "2026-12-15 11:00:35",
             "market_price": "109.00",
             "delivery_time": "-0001-11-30 00:00:00",
             "is_preferential": 0,
@@ -317,10 +317,10 @@
           },
           "status": 10,
           "target_amount": 1,
-          "reach_amount": 167600,
-          "support_number": 32,
+          "reach_amount": 209000,
+          "support_number": 38,
           "reservation_num": 2,
-          "follow_num": 25,
+          "follow_num": 29,
           "platform_type": 10,
           "comment_num": 8,
           "select_comment_num": 0,
@@ -340,13 +340,13 @@
           "is_hidden": 0,
           "source_status": 10,
           "head_cover": "https://i.zhuoyou.com/upload/images/202612/w_720_h_546_s_522008_961f8704-741c-4e6c-8bf6-ebd51733508b.png",
-          "format_follow_num": "25",
+          "format_follow_num": "29",
           "format_comment_num": "8",
           "is_show_progress": 1,
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797277234
+        "now_time": 1797377281
       },
       "updates": {
         "data": [],
@@ -367,7 +367,7 @@
       ],
       "region_status": "target_region",
       "first_seen_at": "2026-12-09T17:00:33.297907+00:00",
-      "last_seen_at": "2026-12-14T19:40:35.291535+00:00"
+      "last_seen_at": "2026-12-15T23:28:02.725730+00:00"
     },
     {
       "id": 395,
@@ -837,7 +837,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797277683
+        "now_time": 1797377827
       },
       "updates": {
         "data": [
@@ -932,7 +932,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:18:06.012318+00:00",
-      "last_seen_at": "2026-12-14T19:48:04.992740+00:00"
+      "last_seen_at": "2026-12-15T23:37:08.908910+00:00"
     },
     {
       "id": 552,
@@ -1072,7 +1072,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797277669
+        "now_time": 1797377808
       },
       "updates": {
         "data": [
@@ -1115,7 +1115,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:17:51.743001+00:00",
-      "last_seen_at": "2026-12-14T19:47:49.932622+00:00"
+      "last_seen_at": "2026-12-15T23:36:49.932868+00:00"
     },
     {
       "id": 3133,
@@ -1393,7 +1393,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797277459
+        "now_time": 1797377555
       },
       "updates": {
         "data": [],
@@ -1409,7 +1409,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:40.102851+00:00",
-      "last_seen_at": "2026-12-14T19:44:20.686513+00:00"
+      "last_seen_at": "2026-12-15T23:32:36.893457+00:00"
     },
     {
       "id": 3134,
@@ -1819,7 +1819,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797277457
+        "now_time": 1797377552
       },
       "updates": {
         "data": [],
@@ -1835,7 +1835,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:37.666324+00:00",
-      "last_seen_at": "2026-12-14T19:44:18.175520+00:00"
+      "last_seen_at": "2026-12-15T23:32:33.578738+00:00"
     },
     {
       "id": 3160,
@@ -3253,7 +3253,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797277448
+        "now_time": 1797377540
       },
       "updates": {
         "data": [
@@ -3790,7 +3790,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:31.212401+00:00",
-      "last_seen_at": "2026-12-14T19:44:09.930807+00:00"
+      "last_seen_at": "2026-12-15T23:32:22.510443+00:00"
     },
     {
       "id": 3270,
@@ -4006,7 +4006,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797277435
+        "now_time": 1797377526
       },
       "updates": {
         "data": [],
@@ -4022,7 +4022,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:17.297482+00:00",
-      "last_seen_at": "2026-12-14T19:43:56.439812+00:00"
+      "last_seen_at": "2026-12-15T23:32:07.150133+00:00"
     },
     {
       "id": 4330,
@@ -4218,7 +4218,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797277260
+        "now_time": 1797377315
       },
       "updates": {
         "data": [],
@@ -4234,7 +4234,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:11:40.133649+00:00",
-      "last_seen_at": "2026-12-14T19:41:01.701616+00:00"
+      "last_seen_at": "2026-12-15T23:28:36.304677+00:00"
     }
   ]
 }
