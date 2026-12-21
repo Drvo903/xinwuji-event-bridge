@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T09:42:55.239324+00:00",
+  "updated_at": "2026-12-21T11:02:22.872453+00:00",
   "source": "https://www.xinwuji.com/api/v1/fundingProjects",
   "scan_window": {
-    "pages": 186,
+    "pages": 187,
     "page_size": 12,
     "max_pages": 200
   },
@@ -102,12 +102,12 @@
           "is_preferential": 0,
           "select_comment_on": 0,
           "preparation_show_on": 0,
+          "remark_show_on": 1,
           "original_price": "0.00",
           "created_at": "2026-11-30 16:08:53",
           "related_goods_id": 0,
           "is_hidden": 0,
           "source_status": 10,
-          "remark_show_on": 1,
           "head_cover": "https://i.zhuoyou.com/uploads/202611/9341796025931261130.jpg",
           "format_follow_num": "10",
           "format_comment_num": "0",
@@ -115,7 +115,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797759268
+        "now_time": 1797850434
       },
       "updates": {
         "data": [],
@@ -135,7 +135,7 @@
       ],
       "region_status": "target_region",
       "first_seen_at": "2026-11-30T13:59:23.010058+00:00",
-      "last_seen_at": "2026-12-20T09:34:29.533478+00:00"
+      "last_seen_at": "2026-12-21T10:53:55.161511+00:00"
     },
     {
       "id": 4608,
@@ -172,9 +172,9 @@
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_42499_3ea2f30e-6e38-4895-a069-1ab83c704775.jpg"
             ],
             "stock_count_total": 999999,
-            "stock_total": 999974,
+            "stock_total": 999970,
             "quota": 0,
-            "updated_at": "2026-12-20 17:18:25",
+            "updated_at": "2026-12-21 17:11:12",
             "market_price": "49.00",
             "delivery_time": "-0001-11-30 00:00:00",
             "is_preferential": 0,
@@ -205,9 +205,9 @@
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_43165_e40c36b0-3b7b-4622-b834-c0f9d4141dd5.jpg"
             ],
             "stock_count_total": 999999,
-            "stock_total": 999967,
+            "stock_total": 999957,
             "quota": 0,
-            "updated_at": "2026-12-20 15:44:18",
+            "updated_at": "2026-12-21 18:27:00",
             "market_price": "79.00",
             "delivery_time": "-0001-11-30 00:00:00",
             "is_preferential": 0,
@@ -238,9 +238,9 @@
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_39853_15b84b70-6c98-46a9-aeea-6d94f46012a4.jpg"
             ],
             "stock_count_total": 999999,
-            "stock_total": 999977,
+            "stock_total": 999974,
             "quota": 0,
-            "updated_at": "2026-12-20 16:53:46",
+            "updated_at": "2026-12-21 15:56:31",
             "market_price": "29.00",
             "delivery_time": "-0001-11-30 00:00:00",
             "is_preferential": 0,
@@ -293,6 +293,39 @@
             "preferential_price": "109.00",
             "show_msg": "",
             "is_can_buy": 1
+          },
+          {
+            "id": 54269,
+            "project_id": 4608,
+            "name": "官方单日跑团票",
+            "description": "含单日进场门票。\r\n请添加QQ273182001，进行官团预约。",
+            "thumbnail": "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_43602_53f99f3b-9492-46d0-91a7-d1211f6c1ba2.jpg",
+            "thumb_urls": [
+              "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_43602_53f99f3b-9492-46d0-91a7-d1211f6c1ba2.jpg"
+            ],
+            "stock_count_total": 17,
+            "stock_total": 13,
+            "quota": 0,
+            "updated_at": "2026-12-21 16:27:59",
+            "market_price": "109.00",
+            "delivery_time": "-0001-11-30 00:00:00",
+            "is_preferential": 0,
+            "preferential_time": 86400,
+            "transport_id": 0,
+            "use_coupon_on": 0,
+            "relation_goods": null,
+            "goods_sort": 0,
+            "start_time": 1798214400,
+            "over_time": 1798387200,
+            "is_show_support": 1,
+            "audience_num": 1,
+            "preferential_text": "早鸟",
+            "option_name": "官方单日跑团票",
+            "is_stock_infinte": 0,
+            "activity_time": "2026.12.26-2026.12.28",
+            "preferential_price": "109.00",
+            "show_msg": "",
+            "is_can_buy": 1
           }
         ],
         "project": {
@@ -318,12 +351,12 @@
           },
           "status": 10,
           "target_amount": 1,
-          "reach_amount": 439100,
-          "support_number": 76,
+          "reach_amount": 590000,
+          "support_number": 95,
           "reservation_num": 2,
-          "follow_num": 44,
+          "follow_num": 49,
           "platform_type": 10,
-          "comment_num": 12,
+          "comment_num": 13,
           "select_comment_num": 0,
           "reservation_time": 1796804954,
           "start_time": 1796825851,
@@ -335,20 +368,20 @@
           "is_preferential": 0,
           "select_comment_on": 0,
           "preparation_show_on": 0,
+          "remark_show_on": 0,
           "original_price": "0.00",
           "created_at": "2026-12-09 16:28:52",
           "related_goods_id": 0,
           "is_hidden": 0,
           "source_status": 10,
-          "remark_show_on": 1,
           "head_cover": "https://i.zhuoyou.com/upload/images/202612/w_720_h_546_s_522008_961f8704-741c-4e6c-8bf6-ebd51733508b.png",
-          "format_follow_num": "44",
-          "format_comment_num": "12",
+          "format_follow_num": "49",
+          "format_comment_num": "13",
           "is_show_progress": 1,
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797759259
+        "now_time": 1797850425
       },
       "updates": {
         "data": [],
@@ -359,7 +392,9 @@
       },
       "activity_dates": [
         "2026-12-25",
-        "2026-12-27"
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28"
       ],
       "date_status": "confirmed",
       "date_confidence": "explicit_year",
@@ -369,7 +404,7 @@
       ],
       "region_status": "target_region",
       "first_seen_at": "2026-12-09T17:00:33.297907+00:00",
-      "last_seen_at": "2026-12-20T09:34:20.459471+00:00"
+      "last_seen_at": "2026-12-21T10:53:46.202880+00:00"
     },
     {
       "id": 395,
@@ -827,6 +862,7 @@
           "is_preferential": 0,
           "select_comment_on": 0,
           "preparation_show_on": 0,
+          "remark_show_on": 0,
           "original_price": "0.00",
           "created_at": "2021-09-28 08:34:53",
           "related_goods_id": 0,
@@ -839,7 +875,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797759742
+        "now_time": 1797850910
       },
       "updates": {
         "data": [
@@ -934,7 +970,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:18:06.012318+00:00",
-      "last_seen_at": "2026-12-20T09:42:23.530009+00:00"
+      "last_seen_at": "2026-12-21T11:01:51.925844+00:00"
     },
     {
       "id": 552,
@@ -1062,6 +1098,7 @@
           "is_preferential": 0,
           "select_comment_on": 0,
           "preparation_show_on": 0,
+          "remark_show_on": 0,
           "original_price": "0.00",
           "created_at": "2021-12-21 10:06:51",
           "related_goods_id": 0,
@@ -1074,7 +1111,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797759725
+        "now_time": 1797850894
       },
       "updates": {
         "data": [
@@ -1117,7 +1154,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:17:51.743001+00:00",
-      "last_seen_at": "2026-12-20T09:42:06.698753+00:00"
+      "last_seen_at": "2026-12-21T11:01:35.487317+00:00"
     },
     {
       "id": 3133,
@@ -1383,6 +1420,7 @@
           "is_preferential": 0,
           "select_comment_on": 0,
           "preparation_show_on": 0,
+          "remark_show_on": 1,
           "original_price": "0.00",
           "created_at": "2025-06-07 14:40:58",
           "related_goods_id": 0,
@@ -1395,7 +1433,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797759501
+        "now_time": 1797850668
       },
       "updates": {
         "data": [],
@@ -1411,7 +1449,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:40.102851+00:00",
-      "last_seen_at": "2026-12-20T09:38:22.078072+00:00"
+      "last_seen_at": "2026-12-21T10:57:49.518564+00:00"
     },
     {
       "id": 3134,
@@ -1809,6 +1847,7 @@
           "is_preferential": 0,
           "select_comment_on": 0,
           "preparation_show_on": 0,
+          "remark_show_on": 1,
           "original_price": "0.00",
           "created_at": "2025-06-07 17:26:07",
           "related_goods_id": 0,
@@ -1821,7 +1860,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797759497
+        "now_time": 1797850665
       },
       "updates": {
         "data": [],
@@ -1837,7 +1876,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:37.666324+00:00",
-      "last_seen_at": "2026-12-20T09:38:18.871793+00:00"
+      "last_seen_at": "2026-12-21T10:57:46.740258+00:00"
     },
     {
       "id": 3160,
@@ -3243,6 +3282,7 @@
           "is_preferential": 1,
           "select_comment_on": 0,
           "preparation_show_on": 0,
+          "remark_show_on": 1,
           "original_price": "0.00",
           "created_at": "2025-06-16 21:14:59",
           "related_goods_id": 0,
@@ -3255,7 +3295,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797759488
+        "now_time": 1797850656
       },
       "updates": {
         "data": [
@@ -3792,7 +3832,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:31.212401+00:00",
-      "last_seen_at": "2026-12-20T09:38:09.875557+00:00"
+      "last_seen_at": "2026-12-21T10:57:37.811509+00:00"
     },
     {
       "id": 3270,
@@ -3996,6 +4036,7 @@
           "is_preferential": 0,
           "select_comment_on": 1,
           "preparation_show_on": 0,
+          "remark_show_on": 0,
           "original_price": "0.00",
           "created_at": "2025-08-11 15:09:34",
           "related_goods_id": 0,
@@ -4008,7 +4049,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797759474
+        "now_time": 1797850642
       },
       "updates": {
         "data": [],
@@ -4024,7 +4065,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:17.297482+00:00",
-      "last_seen_at": "2026-12-20T09:37:55.159445+00:00"
+      "last_seen_at": "2026-12-21T10:57:23.227756+00:00"
     },
     {
       "id": 4330,
@@ -4208,6 +4249,7 @@
           "is_preferential": 0,
           "select_comment_on": 0,
           "preparation_show_on": 0,
+          "remark_show_on": 0,
           "original_price": "0.00",
           "created_at": "2026-09-15 20:16:38",
           "related_goods_id": 0,
@@ -4220,7 +4262,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797759288
+        "now_time": 1797850453
       },
       "updates": {
         "data": [],
@@ -4236,7 +4278,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:11:40.133649+00:00",
-      "last_seen_at": "2026-12-20T09:34:49.483571+00:00"
+      "last_seen_at": "2026-12-21T10:54:14.957527+00:00"
     }
   ]
 }
