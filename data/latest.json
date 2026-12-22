@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:02:22.872453+00:00",
+  "updated_at": "2026-12-22T10:39:43.927477+00:00",
   "source": "https://www.xinwuji.com/api/v1/fundingProjects",
   "scan_window": {
     "pages": 187,
@@ -88,7 +88,7 @@
           "reach_amount": 0,
           "support_number": 0,
           "reservation_num": 0,
-          "follow_num": 10,
+          "follow_num": 11,
           "platform_type": 10,
           "comment_num": 0,
           "select_comment_num": 0,
@@ -109,13 +109,13 @@
           "is_hidden": 0,
           "source_status": 10,
           "head_cover": "https://i.zhuoyou.com/uploads/202611/9341796025931261130.jpg",
-          "format_follow_num": "10",
+          "format_follow_num": "11",
           "format_comment_num": "0",
           "is_show_progress": 1,
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797850434
+        "now_time": 1797935407
       },
       "updates": {
         "data": [],
@@ -135,7 +135,7 @@
       ],
       "region_status": "target_region",
       "first_seen_at": "2026-11-30T13:59:23.010058+00:00",
-      "last_seen_at": "2026-12-21T10:53:55.161511+00:00"
+      "last_seen_at": "2026-12-22T10:30:08.784790+00:00"
     },
     {
       "id": 4608,
@@ -158,25 +158,52 @@
           "image": "https://i.zhuoyou.com/upload/images/202612/w_1080_h_2403_s_2218881_371f0d43-9681-45aa-b042-4e80248e8877.png",
           "text": ""
         },
-        "update": []
+        "update": [
+          {
+            "id": 10961,
+            "project_id": 4608,
+            "title": "第三个你 | 杭州JM04跑团票档更新！",
+            "see_authority": 0,
+            "cover": "https://i.zhuoyou.com/upload/images/202612/w_686_h_280_s_308344_81ceaab9-49c3-4476-9d89-b36402fbee12.png",
+            "detail": "<p>各位朋友大家好！现公开此次JM04官方团内容，感谢各位主持人的支持，为此次JM04 第三个你带来了契合展会主题的精彩特色团。</p>\n<p>有需要的朋友，可以购买新增票档，并联系QQ273182001，进行约团！</p>\n<p>官方团时间安排如下~先到先得。另外本次展会也有自由跑团区，欢迎各位自由约团！</p>\n<p><strong><img src=\"https://i.zhuoyou.com/upload/images/202612/w_684_h_342_s_106864_8afe1756-4ff1-4e18-aadb-003f77ef86d2.png\" style=\"padding-top: 1em; padding-bottom: 1em; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /></strong></p>",
+            "select_comment_num": 0,
+            "comment_num": 0,
+            "created_at": "2026-12-22 13:41:38",
+            "updated_at": "2026-12-22 14:15:30",
+            "company_id": 467,
+            "is_notice": 1,
+            "is_draft": 0,
+            "is_timed_publish": 0,
+            "timed_publish_time": 0,
+            "is_publish": 1,
+            "related_project_id": 0,
+            "related_community": 0,
+            "detail_information": {
+              "image": "https://i.zhuoyou.com/upload/images/202612/w_684_h_342_s_106864_8afe1756-4ff1-4e18-aadb-003f77ef86d2.png",
+              "text": "各位朋友大家好！现公开此次JM04官方团内容，感谢各位主持人的支持，为此次JM04 第三个你带来了契合展会主题的精彩特色团。\n有需要的朋友，可以购买新增票档，并联系QQ273182001，进行约团！\n官方团时间安排如下~先到先得。另外本次展会也有自由跑团区，欢迎各位自由约团！\n"
+            },
+            "webview_link": "https://shop.zhuoyou.com/api/v1/webview/projectUpdate/10961",
+            "number": 1
+          }
+        ]
       },
       "goods": {
         "data": [
           {
             "id": 53261,
             "project_id": 4608,
-            "name": "JM04单日单人票 9:00-17:00",
+            "name": "JM04单日单人票 9:30-17:00",
             "description": "预售票49元，现场购票79元。\r\n现场可获得JM04专属票根 × 1，\r\n「WRITER」JM04限定主题明信片 × 2。\r\n猎人桌游吧单人1小时体验券 × 1。\r\n可任选12/25-27中的任何一天进行核销。",
             "thumbnail": "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_42499_3ea2f30e-6e38-4895-a069-1ab83c704775.jpg",
             "thumb_urls": [
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_42499_3ea2f30e-6e38-4895-a069-1ab83c704775.jpg"
             ],
             "stock_count_total": 999999,
-            "stock_total": 999970,
+            "stock_total": 999969,
             "quota": 0,
-            "updated_at": "2026-12-21 17:11:12",
+            "updated_at": "2026-12-22 18:25:25",
             "market_price": "49.00",
-            "delivery_time": "-0001-11-30 00:00:00",
+            "delivery_time": "2026-12-31 00:00:00",
             "is_preferential": 0,
             "preferential_time": 86400,
             "transport_id": 0,
@@ -188,7 +215,7 @@
             "is_show_support": 1,
             "audience_num": 1,
             "preferential_text": "早鸟",
-            "option_name": "JM04单日单人票 9:00-17:00",
+            "option_name": "JM04单日单人票 9:30-17:00",
             "is_stock_infinte": 1,
             "activity_time": "2026.12.25-2026.12.27",
             "preferential_price": "49.00",
@@ -198,18 +225,18 @@
           {
             "id": 53279,
             "project_id": 4608,
-            "name": "JM04单日双人票 9:00-17:00",
+            "name": "JM04单日双人票 9:30-17:00",
             "description": "此为双人预售票档，单张现场购票79元。\r\n现场可获得JM04专属票根 × 2，\r\n「WRITER」JM04限定主题明信片 × 4。\r\n猎人桌游吧单人1小时体验券 × 1。\r\n可任选12/25-27中的任何一天进行核销。",
             "thumbnail": "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_43165_e40c36b0-3b7b-4622-b834-c0f9d4141dd5.jpg",
             "thumb_urls": [
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_43165_e40c36b0-3b7b-4622-b834-c0f9d4141dd5.jpg"
             ],
             "stock_count_total": 999999,
-            "stock_total": 999957,
+            "stock_total": 999943,
             "quota": 0,
-            "updated_at": "2026-12-21 18:27:00",
+            "updated_at": "2026-12-22 18:25:25",
             "market_price": "79.00",
-            "delivery_time": "-0001-11-30 00:00:00",
+            "delivery_time": "2026-12-31 00:00:00",
             "is_preferential": 0,
             "preferential_time": 86400,
             "transport_id": 0,
@@ -221,7 +248,7 @@
             "is_show_support": 1,
             "audience_num": 2,
             "preferential_text": "早鸟",
-            "option_name": "JM04单日双人票 9:00-17:00",
+            "option_name": "JM04单日双人票 9:30-17:00",
             "is_stock_infinte": 1,
             "activity_time": "2026.12.25-2026.12.27",
             "preferential_price": "79.00",
@@ -231,18 +258,18 @@
           {
             "id": 53280,
             "project_id": 4608,
-            "name": "JM04单日学生票9:00-17:00",
+            "name": "JM04单日学生票9:30-17:00",
             "description": "学生预售票29元，现场购票79元。\r\n现场可获得JM04专属票根 × 1，\r\n「WRITER」JM04限定主题明信片 × 2。\r\n猎人桌游吧单人1小时体验券 × 1。\r\n可任选12/25-27中的任何一天进行核销。\r\n学生票需现场出示在校学生证件核验，否则需要现场补差价。",
             "thumbnail": "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_39853_15b84b70-6c98-46a9-aeea-6d94f46012a4.jpg",
             "thumb_urls": [
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_39853_15b84b70-6c98-46a9-aeea-6d94f46012a4.jpg"
             ],
             "stock_count_total": 999999,
-            "stock_total": 999974,
+            "stock_total": 999972,
             "quota": 0,
-            "updated_at": "2026-12-21 15:56:31",
+            "updated_at": "2026-12-22 18:25:25",
             "market_price": "29.00",
-            "delivery_time": "-0001-11-30 00:00:00",
+            "delivery_time": "2026-12-31 00:00:00",
             "is_preferential": 0,
             "preferential_time": 86400,
             "transport_id": 0,
@@ -254,7 +281,7 @@
             "is_show_support": 1,
             "audience_num": 1,
             "preferential_text": "早鸟",
-            "option_name": "JM04单日学生票9:00-17:00",
+            "option_name": "JM04单日学生票9:30-17:00",
             "is_stock_infinte": 1,
             "activity_time": "2026.12.25-2026.12.27",
             "preferential_price": "29.00",
@@ -264,18 +291,18 @@
           {
             "id": 53281,
             "project_id": 4608,
-            "name": "JM04单日VIP票8:30-17:00",
+            "name": "JM04单日VIP票9:00-17:00",
             "description": "限量30张，可提前30分钟入场。\r\n现场可获得JM04专属票根 × 1，\r\n「WRITER」JM04限定主题明信片 × 2，\r\nJM04“第三个你”主题帆布袋 × 1，\r\nJM04“第三个你”亚克力立牌 × 1，\r\nJM04“第三个你”冰箱贴 × 1，\r\n猎人桌游吧单人1小时体验券 × 1。\r\n可任选12/25-27中的任何一天进行核销。",
             "thumbnail": "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_71887_f9068a44-530e-4ed1-899f-7a313f8c2ca7.jpg",
             "thumb_urls": [
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_71887_f9068a44-530e-4ed1-899f-7a313f8c2ca7.jpg"
             ],
             "stock_count_total": 30,
-            "stock_total": 30,
+            "stock_total": 20,
             "quota": 1,
-            "updated_at": "2026-12-15 11:00:35",
+            "updated_at": "2026-12-22 18:25:25",
             "market_price": "109.00",
-            "delivery_time": "-0001-11-30 00:00:00",
+            "delivery_time": "2026-12-31 00:00:00",
             "is_preferential": 0,
             "preferential_time": 86400,
             "transport_id": 0,
@@ -287,7 +314,7 @@
             "is_show_support": 1,
             "audience_num": 1,
             "preferential_text": "早鸟",
-            "option_name": "JM04单日VIP票8:30-17:00",
+            "option_name": "JM04单日VIP票9:00-17:00",
             "is_stock_infinte": 0,
             "activity_time": "2026.12.25-2026.12.27",
             "preferential_price": "109.00",
@@ -297,18 +324,18 @@
           {
             "id": 54269,
             "project_id": 4608,
-            "name": "官方单日跑团票",
+            "name": "官方单日跑团票9:30-17:00",
             "description": "含单日进场门票。\r\n请添加QQ273182001，进行官团预约。",
             "thumbnail": "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_43602_53f99f3b-9492-46d0-91a7-d1211f6c1ba2.jpg",
             "thumb_urls": [
               "https://i.zhuoyou.com/upload/images/202612/w_200_h_200_s_43602_53f99f3b-9492-46d0-91a7-d1211f6c1ba2.jpg"
             ],
             "stock_count_total": 17,
-            "stock_total": 13,
+            "stock_total": 10,
             "quota": 0,
-            "updated_at": "2026-12-21 16:27:59",
+            "updated_at": "2026-12-22 18:25:35",
             "market_price": "109.00",
-            "delivery_time": "-0001-11-30 00:00:00",
+            "delivery_time": "2026-12-31 00:00:00",
             "is_preferential": 0,
             "preferential_time": 86400,
             "transport_id": 0,
@@ -320,7 +347,7 @@
             "is_show_support": 1,
             "audience_num": 1,
             "preferential_text": "早鸟",
-            "option_name": "官方单日跑团票",
+            "option_name": "官方单日跑团票9:30-17:00",
             "is_stock_infinte": 0,
             "activity_time": "2026.12.26-2026.12.28",
             "preferential_price": "109.00",
@@ -351,10 +378,10 @@
           },
           "status": 10,
           "target_amount": 1,
-          "reach_amount": 590000,
-          "support_number": 95,
+          "reach_amount": 853000,
+          "support_number": 124,
           "reservation_num": 2,
-          "follow_num": 49,
+          "follow_num": 53,
           "platform_type": 10,
           "comment_num": 13,
           "select_comment_num": 0,
@@ -375,18 +402,45 @@
           "is_hidden": 0,
           "source_status": 10,
           "head_cover": "https://i.zhuoyou.com/upload/images/202612/w_720_h_546_s_522008_961f8704-741c-4e6c-8bf6-ebd51733508b.png",
-          "format_follow_num": "49",
+          "format_follow_num": "53",
           "format_comment_num": "13",
           "is_show_progress": 1,
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797850425
+        "now_time": 1797935397
       },
       "updates": {
-        "data": [],
-        "total_page": 0,
-        "total": 0,
+        "data": [
+          {
+            "id": 10961,
+            "project_id": 4608,
+            "title": "第三个你 | 杭州JM04跑团票档更新！",
+            "see_authority": 0,
+            "cover": "https://i.zhuoyou.com/upload/images/202612/w_686_h_280_s_308344_81ceaab9-49c3-4476-9d89-b36402fbee12.png",
+            "detail": "<p>各位朋友大家好！现公开此次JM04官方团内容，感谢各位主持人的支持，为此次JM04 第三个你带来了契合展会主题的精彩特色团。</p>\n<p>有需要的朋友，可以购买新增票档，并联系QQ273182001，进行约团！</p>\n<p>官方团时间安排如下~先到先得。另外本次展会也有自由跑团区，欢迎各位自由约团！</p>\n<p><strong><img src=\"https://i.zhuoyou.com/upload/images/202612/w_684_h_342_s_106864_8afe1756-4ff1-4e18-aadb-003f77ef86d2.png\" style=\"padding-top: 1em; padding-bottom: 1em; margin-top: 0px; margin-bottom: 0px; width: 100%; position: relative; left: 50%; box-sizing: content-box; transform: translateX(-50%);\" /></strong></p>",
+            "select_comment_num": 0,
+            "comment_num": 0,
+            "created_at": "2026-12-22 13:41:38",
+            "updated_at": "2026-12-22 14:15:30",
+            "company_id": 467,
+            "is_notice": 1,
+            "is_draft": 0,
+            "is_timed_publish": 0,
+            "timed_publish_time": 0,
+            "is_publish": 1,
+            "related_project_id": 0,
+            "related_community": 0,
+            "detail_information": {
+              "image": "https://i.zhuoyou.com/upload/images/202612/w_684_h_342_s_106864_8afe1756-4ff1-4e18-aadb-003f77ef86d2.png",
+              "text": "各位朋友大家好！现公开此次JM04官方团内容，感谢各位主持人的支持，为此次JM04 第三个你带来了契合展会主题的精彩特色团。\n有需要的朋友，可以购买新增票档，并联系QQ273182001，进行约团！\n官方团时间安排如下~先到先得。另外本次展会也有自由跑团区，欢迎各位自由约团！\n"
+            },
+            "webview_link": "https://shop.zhuoyou.com/api/v1/webview/projectUpdate/10961",
+            "number": 1
+          }
+        ],
+        "total_page": 1,
+        "total": 1,
         "limit": 20,
         "now_page": 1
       },
@@ -404,7 +458,7 @@
       ],
       "region_status": "target_region",
       "first_seen_at": "2026-12-09T17:00:33.297907+00:00",
-      "last_seen_at": "2026-12-21T10:53:46.202880+00:00"
+      "last_seen_at": "2026-12-22T10:29:58.890482+00:00"
     },
     {
       "id": 395,
@@ -875,7 +929,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797850910
+        "now_time": 1797935947
       },
       "updates": {
         "data": [
@@ -970,7 +1024,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:18:06.012318+00:00",
-      "last_seen_at": "2026-12-21T11:01:51.925844+00:00"
+      "last_seen_at": "2026-12-22T10:39:08.868346+00:00"
     },
     {
       "id": 552,
@@ -1111,7 +1165,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797850894
+        "now_time": 1797935929
       },
       "updates": {
         "data": [
@@ -1154,7 +1208,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:17:51.743001+00:00",
-      "last_seen_at": "2026-12-21T11:01:35.487317+00:00"
+      "last_seen_at": "2026-12-22T10:38:51.023867+00:00"
     },
     {
       "id": 3133,
@@ -1433,7 +1487,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797850668
+        "now_time": 1797935674
       },
       "updates": {
         "data": [],
@@ -1449,7 +1503,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:40.102851+00:00",
-      "last_seen_at": "2026-12-21T10:57:49.518564+00:00"
+      "last_seen_at": "2026-12-22T10:34:36.158269+00:00"
     },
     {
       "id": 3134,
@@ -1860,7 +1914,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797850665
+        "now_time": 1797935671
       },
       "updates": {
         "data": [],
@@ -1876,7 +1930,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:37.666324+00:00",
-      "last_seen_at": "2026-12-21T10:57:46.740258+00:00"
+      "last_seen_at": "2026-12-22T10:34:32.897705+00:00"
     },
     {
       "id": 3160,
@@ -3295,7 +3349,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797850656
+        "now_time": 1797935660
       },
       "updates": {
         "data": [
@@ -3832,7 +3886,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:31.212401+00:00",
-      "last_seen_at": "2026-12-21T10:57:37.811509+00:00"
+      "last_seen_at": "2026-12-22T10:34:22.344707+00:00"
     },
     {
       "id": 3270,
@@ -4049,7 +4103,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797850642
+        "now_time": 1797935644
       },
       "updates": {
         "data": [],
@@ -4065,7 +4119,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:17.297482+00:00",
-      "last_seen_at": "2026-12-21T10:57:23.227756+00:00"
+      "last_seen_at": "2026-12-22T10:34:05.356567+00:00"
     },
     {
       "id": 4330,
@@ -4262,7 +4316,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1797850453
+        "now_time": 1797935431
       },
       "updates": {
         "data": [],
@@ -4278,7 +4332,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:11:40.133649+00:00",
-      "last_seen_at": "2026-12-21T10:54:14.957527+00:00"
+      "last_seen_at": "2026-12-22T10:30:32.116364+00:00"
     }
   ]
 }
