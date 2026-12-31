@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:06:29.094939+00:00",
+  "updated_at": "2026-12-31T11:26:34.523008+00:00",
   "source": "https://www.xinwuji.com/api/v1/fundingProjects",
   "scan_window": {
     "pages": 188,
@@ -476,7 +476,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1798628753
+        "now_time": 1798716358
       },
       "updates": {
         "data": [
@@ -571,7 +571,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:18:06.012318+00:00",
-      "last_seen_at": "2026-12-30T11:05:54.549291+00:00"
+      "last_seen_at": "2026-12-31T11:25:59.551463+00:00"
     },
     {
       "id": 552,
@@ -712,7 +712,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1798628735
+        "now_time": 1798716340
       },
       "updates": {
         "data": [
@@ -755,7 +755,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:17:51.743001+00:00",
-      "last_seen_at": "2026-12-30T11:05:36.165559+00:00"
+      "last_seen_at": "2026-12-31T11:25:41.264185+00:00"
     },
     {
       "id": 3133,
@@ -1034,7 +1034,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1798628484
+        "now_time": 1798716084
       },
       "updates": {
         "data": [],
@@ -1050,7 +1050,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:40.102851+00:00",
-      "last_seen_at": "2026-12-30T11:01:25.675151+00:00"
+      "last_seen_at": "2026-12-31T11:21:25.374377+00:00"
     },
     {
       "id": 3134,
@@ -1461,7 +1461,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1798628481
+        "now_time": 1798716081
       },
       "updates": {
         "data": [],
@@ -1477,7 +1477,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:37.666324+00:00",
-      "last_seen_at": "2026-12-30T11:01:22.561239+00:00"
+      "last_seen_at": "2026-12-31T11:21:22.270177+00:00"
     },
     {
       "id": 3160,
@@ -2896,7 +2896,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1798628470
+        "now_time": 1798716070
       },
       "updates": {
         "data": [
@@ -3433,7 +3433,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:31.212401+00:00",
-      "last_seen_at": "2026-12-30T11:01:12.278098+00:00"
+      "last_seen_at": "2026-12-31T11:21:12.139445+00:00"
     },
     {
       "id": 3270,
@@ -3650,7 +3650,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1798628454
+        "now_time": 1798716054
       },
       "updates": {
         "data": [],
@@ -3666,7 +3666,7 @@
       "date_sources": [],
       "region_status": "unknown",
       "first_seen_at": "2026-11-05T11:14:17.297482+00:00",
-      "last_seen_at": "2026-12-30T11:00:55.714696+00:00"
+      "last_seen_at": "2026-12-31T11:20:55.431195+00:00"
     },
     {
       "id": 4330,
@@ -3863,7 +3863,7 @@
           "relay_members": []
         },
         "preferential_time": 86400,
-        "now_time": 1798628239
+        "now_time": 1798715840
       },
       "updates": {
         "data": [],
@@ -3879,7 +3879,7 @@
       "date_sources": [],
       "region_status": "target_region",
       "first_seen_at": "2026-11-05T11:11:40.133649+00:00",
-      "last_seen_at": "2026-12-30T10:57:20.900304+00:00"
+      "last_seen_at": "2026-12-31T11:17:21.826893+00:00"
     }
   ]
 }
